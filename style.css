@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    /* background-image: linear-gradient(to right, #142f44, #205b7a); */
+    background-color: #142f44;
+    width: 100%;
+    font-size: 24px;
+}
+body{
+    height: 100vh;
+}
+
+header{
+    text-align: center;
+    padding: 1rem;
+    color: #a2bbcf;
+    margin-bottom: 1.5rem;
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    margin: 0 auto;
+    gap: 1rem;
+    background-color: #a2bbcf;
+    border-radius:1rem ;
+    padding: 1rem;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    box-shadow: 0 3px 15px 12px rgba(162,187,207,0.1);
+}
+input{
+    border: none;
+    padding: 1.5rem;
+    background-color: transparent;
+    outline: none;
+    font-size: 200%;
+    cursor: pointer;
+    height: 15vh;
+}
+input::placeholder{
+    color: #142f44;
+}
+#box{
+    grid-column: span 4;
+    color: #142f44;
+    text-align: right;
+    
+}
+button{
+    height: 8vh;
+    background-color: #142f44;
+    color: #a2bbcf;
+    border: 1px solid #142f44;
+    border-radius: 100%;
+    font-size: 120%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+.sign{
+    color: lightseagreen;
+}
+button:hover,
+button:active{
+    background-color: #205b7a;
+    border: 1px solid #205b7a;
+}
+@media only screen and (min-width: 1024px) {
+    .container{
+        width: 500px;
+        height: 78vh;
+    }
+    #box{
+        font-size: 220%;
+    }
+ }
+@media all and (min-width: 768px) and (max-width: 1024px) {
+    .container{
+        width: 450px;
+        height: 75vh;
+    }
+    #box{
+        font-size: 180%;
+    }
+    input{
+        height: 15vh;
+    }
+    bottom{
+        height: 5vh;
+        font-size: 100%;
+    }
+ }
+@media all and (min-width: 480px) and (max-width: 768px) {
+    .container{
+        width: 350px;
+    }
+    #box{
+        font-size: 180%;
+        height: 10vh;
+    }
+    bottom{
+        height: 7vh;
+        font-size: 110%;
+    }
+ }
+
+@media all and (max-width: 480px) { 
+    .container{
+        width: 300px;
+        height: 70vh;
+        gap: 0.2rem;
+        padding: 0.5rem;
+    }
+    #box{
+        font-size: 150%;
+        height: 7vh;
+    }
+    bottom{
+        height: 5vh;
+        font-size: 90%;
+    }
+}
